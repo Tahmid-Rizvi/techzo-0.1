@@ -1,0 +1,2 @@
+-- Seed data for Techzo E-Commerce
+-- Add initial categories and sample products here.
